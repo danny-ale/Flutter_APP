@@ -4,7 +4,6 @@ import '../../../../app/router/app_router.dart';
 import '../../../../core/services/trip_service.dart';
 import '../../../profile/presentation/pages/profile_page.dart';
 import '../../../wallet/presentation/pages/wallet_page.dart';
-//import '../../../shared/widgets/permission_notification.dart';
 
 class DashboardPage extends StatefulWidget {
   const DashboardPage({super.key});
@@ -110,10 +109,8 @@ class _DashboardPageState extends State<DashboardPage> {
       child: ListView(
           padding: EdgeInsets.zero,
           children: [
-            // Mostrar banner de viaje activo si existe
             if (hasActiveTrip)
               _buildActiveTripBanner(tripService, context),
-            // Header with back and menu
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
               child: Row(
@@ -157,7 +154,6 @@ class _DashboardPageState extends State<DashboardPage> {
                 ],
               ),
             ),
-            // Balance Card
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Container(
@@ -265,7 +261,6 @@ class _DashboardPageState extends State<DashboardPage> {
               ),
             ),
             const SizedBox(height: 24),
-            // Promotional Card
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Container(
@@ -333,7 +328,6 @@ class _DashboardPageState extends State<DashboardPage> {
                       ),
                     ),
                     const SizedBox(width: 16),
-                    // Shopping bags illustration
                     Container(
                       width: 100,
                       height: 100,
@@ -352,7 +346,6 @@ class _DashboardPageState extends State<DashboardPage> {
               ),
             ),
             const SizedBox(height: 24),
-            // Service Options
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: GridView.count(
@@ -393,7 +386,6 @@ class _DashboardPageState extends State<DashboardPage> {
               ),
             ),
             const SizedBox(height: 24),
-            // Service History Section
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 16),
               child: Text(
@@ -444,7 +436,6 @@ class _DashboardPageState extends State<DashboardPage> {
               ),
             ),
             const SizedBox(height: 24),
-            // Recent Rides Section
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 16),
               child: Text(

@@ -58,7 +58,6 @@ class _ProfilePageState extends State<ProfilePage> {
           padding: const EdgeInsets.all(20),
           child: Column(
             children: [
-              // Profile Picture
               Center(
                 child: Column(
                   children: [
@@ -118,7 +117,6 @@ class _ProfilePageState extends State<ProfilePage> {
                 ),
               ),
               const SizedBox(height: 32),
-              // Form Fields
               _buildTextField(
                 label: 'Nombre Completo',
                 controller: _nameController,
@@ -190,7 +188,6 @@ class _ProfilePageState extends State<ProfilePage> {
                 ),
               ],
               const SizedBox(height: 32),
-              // Action Buttons
               SizedBox(
                 width: double.infinity,
                 height: 50,

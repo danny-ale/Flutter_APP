@@ -1,15 +1,14 @@
-// Modelo que representa un viaje en progreso
 class Trip {
   final String id;
   final String origin;
   final String destination;
-  final String carType; // 'Comfort', 'Premium', etc.
+  final String carType;
   final String driverName;
   final String driverRating;
   final String carPlate;
   final String paymentMethod;
   final double estimatedCost;
-  final String status; // 'confirmed', 'driver_arriving', 'in_progress', 'completed'
+  final String status;
   final int estimatedMinutes;
   final double driverLatitude;
   final double driverLongitude;
@@ -32,7 +31,6 @@ class Trip {
     required this.driverImage,
   });
 
-  // Factory para crear un Trip desde JSON
   factory Trip.fromJson(Map<String, dynamic> json) {
     return Trip(
       id: json['id'] ?? '',
@@ -52,7 +50,6 @@ class Trip {
     );
   }
 
-  // Convertir Trip a JSON
   Map<String, dynamic> toJson() {
     return {
       'id': id,
@@ -72,7 +69,6 @@ class Trip {
     };
   }
 
-  // Crear copia con cambios
   Trip copyWith({
     String? id,
     String? origin,

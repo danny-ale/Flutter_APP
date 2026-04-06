@@ -96,7 +96,6 @@ class LoginInitialScreen extends StatelessWidget {
               const SizedBox(),
               Column(
                 children: [
-                  // Logo
                   Container(
                     width: 100,
                     height: 100,
@@ -111,7 +110,6 @@ class LoginInitialScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 40),
-                  // Social login options
                   _SocialButton(
                     iconNode: const Icon(LucideIcons.facebook, color: Color(0xFF1877F2), size: 24),
                     label: 'Continuar con Facebook',
@@ -119,7 +117,7 @@ class LoginInitialScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 16),
                   _SocialButton(
-                    iconNode: const Icon(LucideIcons.twitter, color: Colors.blue, size: 24), // X (Twitter) icon
+                    iconNode: const Icon(LucideIcons.twitter, color: Colors.blue, size: 24),
                     label: 'Continuar con X',
                     onPressed: () {},
                   ),
@@ -134,7 +132,6 @@ class LoginInitialScreen extends StatelessWidget {
                     onPressed: () {},
                   ),
                   const SizedBox(height: 24),
-                  // Divider with OR
                   Row(
                     children: [
                       const Expanded(child: Divider()),
@@ -153,7 +150,6 @@ class LoginInitialScreen extends StatelessWidget {
                     ],
                   ),
                   const SizedBox(height: 24),
-                  // Sign in with password
                   SizedBox(
                     width: double.infinity,
                     height: 50,
@@ -177,7 +173,6 @@ class LoginInitialScreen extends StatelessWidget {
                   ),
                 ],
               ),
-              // Sign up footer
               Center(
                 child: RichText(
                   text: TextSpan(
@@ -248,7 +243,6 @@ class _SignInScreenState extends State<SignInScreen> {
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
           child: Column(
             children: [
-              // Header with back button
               Row(
                 children: [
                   IconButton(
@@ -258,7 +252,6 @@ class _SignInScreenState extends State<SignInScreen> {
                   const Spacer(),
                 ],
               ),
-              // Logo
               Container(
                 width: 80,
                 height: 80,
@@ -273,7 +266,6 @@ class _SignInScreenState extends State<SignInScreen> {
                 ),
               ),
               const SizedBox(height: 32),
-              // Form
               Form(
                 key: _formKey,
                 child: Column(
@@ -349,7 +341,6 @@ class _SignInScreenState extends State<SignInScreen> {
                 ),
               ),
               const SizedBox(height: 24),
-              // Sign In button
               SizedBox(
                 width: double.infinity,
                 height: 50,
@@ -372,7 +363,6 @@ class _SignInScreenState extends State<SignInScreen> {
                 ),
               ),
               const Spacer(),
-              // Sign up link
               Center(
                 child: RichText(
                   text: TextSpan(
@@ -453,7 +443,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 20),
           child: Column(
             children: [
-              // Header with back button
               Row(
                 children: [
                   IconButton(
@@ -463,22 +452,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                   const Spacer(),
                 ],
               ),
-              // Logo
-              Container(
-                width: 80,
-                height: 80,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  color: const Color(0xFF007AFF).withOpacity(0.1),
-                ),
-                child: const Icon(
-                  Icons.local_taxi_rounded,
-                  size: 40,
-                  color: Color(0xFF007AFF),
-                ),
-              ),
-              const SizedBox(height: 32),
-              // Form
+
               Expanded(
                 child: SingleChildScrollView(
                   child: Form(
@@ -542,7 +516,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           },
                         ),
                         const SizedBox(height: 24),
-                        // Sign Up button
                         SizedBox(
                           width: double.infinity,
                           height: 50,
@@ -565,7 +538,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                         ),
                         const SizedBox(height: 24),
-                        // Divider with OR
                         Row(
                           children: [
                             const Expanded(child: Divider()),
@@ -584,7 +556,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ],
                         ),
                         const SizedBox(height: 24),
-                        // Social login buttons
                         Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
@@ -609,7 +580,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ],
                         ),
                         const SizedBox(height: 24),
-                        // Terms checkbox
                         Row(
                           children: [
                             Checkbox(
@@ -636,7 +606,6 @@ class _SignUpScreenState extends State<SignUpScreen> {
                   ),
                 ),
               ),
-              // Sign in link
               const SizedBox(height: 16),
               Center(
                 child: RichText(

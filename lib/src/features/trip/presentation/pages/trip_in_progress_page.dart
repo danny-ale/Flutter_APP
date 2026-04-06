@@ -22,7 +22,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
     _tripService = TripService();
     _trip = _tripService.getCurrentTrip()!;
 
-    // Simulación de cambios de estado del viaje
     _simulateTrip();
   }
 
@@ -45,21 +44,18 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
       }
     });
 
-    // Simular actualización de ubicación cada 2 segundos
     Future.doWhile(() async {
       if (!mounted) return false;
       
       await Future.delayed(const Duration(seconds: 2));
       
       if (mounted && _tripService.hasActiveTrip()) {
-        // Simular movimiento del conductor
         final random = DateTime.now().millisecond % 100 / 1000;
         _tripService.updateDriverLocation(
           25.6867 + random,
           -100.3161 + random,
         );
 
-        // Reducir tiempo estimado
         if (_trip.estimatedMinutes > 0) {
           _tripService.updateEstimatedTime(_trip.estimatedMinutes - 1);
           setState(() {
@@ -122,7 +118,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Mapa real con flutter_map
             Container(
               height: 300,
               width: double.infinity,
@@ -153,7 +148,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                   ),
                   MarkerLayer(
                     markers: [
-                      // Ubicación actual (usuario)
                       Marker(
                         point: LatLng(25.6867, -100.3161),
                         child: Container(
@@ -181,7 +175,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                           ),
                         ),
                       ),
-                      // Ubicación del conductor
                       Marker(
                         point: LatLng(
                           _trip.driverLatitude,
@@ -212,7 +205,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                           ),
                         ),
                       ),
-                      // Destino
                       Marker(
                         point: LatLng(25.6900, -100.3140),
                         child: Container(
@@ -242,7 +234,7 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                       ),
                     ],
                   ),
-                  // Línea de ruta (polilinea)
+
                   PolylineLayer(
                     polylines: [
                       Polyline(
@@ -263,13 +255,11 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
               ),
             ),
             const SizedBox(height: 20),
-            // Driver info section
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Status badge
                   Container(
                     padding: const EdgeInsets.symmetric(
                       horizontal: 12,
@@ -303,7 +293,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  // Driver card
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
@@ -377,7 +366,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  // Car plate and info
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
@@ -431,7 +419,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  // Route info
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
@@ -444,7 +431,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                         ),
                       ),
                       const SizedBox(height: 12),
-                      // Origin
                       Row(
                         children: [
                           Container(
@@ -487,7 +473,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                         ],
                       ),
                       const SizedBox(height: 12),
-                      // Divider line
                       Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 20),
                         child: Container(
@@ -497,7 +482,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                         ),
                       ),
                       const SizedBox(height: 12),
-                      // Destination
                       Row(
                         children: [
                           Container(
@@ -542,7 +526,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                     ],
                   ),
                   const SizedBox(height: 16),
-                  // Payment info
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
@@ -596,7 +579,6 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                     ),
                   ),
                   const SizedBox(height: 24),
-                  // Action buttons
                   if (_trip.status != 'completed')
                     Row(
                       children: [

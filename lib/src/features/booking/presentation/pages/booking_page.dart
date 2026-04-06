@@ -126,7 +126,6 @@ class _LocationSelectionScreenState extends State<LocationSelectionScreen> {
       body: SafeArea(
         child: Stack(
           children: [
-            // Map using flutter_map
             FlutterMap(
               options: MapOptions(
                 initialCenter: LatLng(25.6866, -100.3161),
@@ -159,7 +158,6 @@ class _LocationSelectionScreenState extends State<LocationSelectionScreen> {
                 ),
               ],
             ),
-            // Header
             Positioned(
               top: 16,
               left: 16,
@@ -180,7 +178,6 @@ class _LocationSelectionScreenState extends State<LocationSelectionScreen> {
                 ],
               ),
             ),
-            // Bottom sheet
             Positioned(
               bottom: 0,
               left: 0,
@@ -316,7 +313,6 @@ class _SelectCarScreenState extends State<SelectCarScreen> {
                 ),
               ),
               const SizedBox(height: 20),
-              // Car options
               _CarOption(
                 title: 'Estándar',
                 subtitle: '2 Pasajeros',
@@ -438,7 +434,6 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
                 ),
               ),
               const SizedBox(height: 20),
-              // Payment options
               _PaymentOption(
                 title: 'Mi Cartera',
                 subtitle: r'$5,000.00 MXN',
@@ -613,7 +608,6 @@ class BookingCompleteScreen extends StatelessWidget {
                     padding: const EdgeInsets.symmetric(vertical: 14),
                   ),
                   onPressed: () {
-                    // Crear el viaje con datos de ejemplo
                     final trip = Trip(
                       id: 'TRIP_${DateTime.now().millisecondsSinceEpoch}',
                       origin: 'Calle Principal 123, Monterrey',
@@ -631,11 +625,9 @@ class BookingCompleteScreen extends StatelessWidget {
                       driverImage: 'assets/driver.png',
                     );
 
-                    // Guardar el viaje en el servicio
                     final tripService = TripService();
                     tripService.setCurrentTrip(trip);
 
-                    // Navegar a la pantalla de viaje en progreso
                     Navigator.pushNamedAndRemoveUntil(
                       context,
                       AppRouter.tripInProgress,
@@ -936,7 +928,6 @@ class DriverInfoScreen extends StatelessWidget {
               Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  // Driver Avatar
                   Container(
                     width: 120,
                     height: 120,
@@ -995,7 +986,6 @@ class DriverInfoScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 24),
-                  // Vehicle Info
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(
@@ -1048,7 +1038,6 @@ class DriverInfoScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  // Contact Info
                   Container(
                     padding: const EdgeInsets.all(16),
                     decoration: BoxDecoration(

@@ -77,7 +77,6 @@ class _BusPageState extends State<BusPage> {
             ticketCount: _selectedTickets,
             onPaymentMethodSelected: (method) {
               if (method == 'card') {
-                // Mostrar pantalla de tarjeta
                 Navigator.push(
                   context,
                   MaterialPageRoute(
@@ -189,7 +188,6 @@ class _MetroPageState extends State<MetroPage> {
             ticketCount: _selectedTickets,
             onPaymentMethodSelected: (method) {
               if (method == 'card') {
-                // Mostrar pantalla de tarjeta
                 Navigator.push(
                   context,
                   MaterialPageRoute(
@@ -541,7 +539,6 @@ class _CreditCardScreenState extends State<CreditCardScreen> {
   }
 
   bool _validateCardNumber(String cardNumber) {
-    // Luhn algorithm
     cardNumber = cardNumber.replaceAll(' ', '');
     if (cardNumber.length < 13 || cardNumber.length > 19) return false;
 
@@ -575,7 +572,6 @@ class _CreditCardScreenState extends State<CreditCardScreen> {
       final year = int.parse(parts[1]);
 
       if (month < 1 || month > 12) return false;
-      // Allow years from 2024 (24) to 2099 (99)
       if (year < 24 || year > 99) return false;
 
       return true;
@@ -589,7 +585,6 @@ class _CreditCardScreenState extends State<CreditCardScreen> {
       _errorMessage = null;
     });
 
-    // Validations
     if (_cardNumberController.text.isEmpty) {
       setState(() {
         _errorMessage = 'Please enter card number';
@@ -632,7 +627,6 @@ class _CreditCardScreenState extends State<CreditCardScreen> {
       return;
     }
 
-    // Process payment
     setState(() {
       _isProcessing = true;
     });
@@ -711,7 +705,6 @@ class _CreditCardScreenState extends State<CreditCardScreen> {
                           ),
                         ),
                         onChanged: (value) {
-                          // Format with spaces
                           final cleaned = value.replaceAll(' ', '');
                           if (cleaned.length <= 16) {
                             final formatted = cleaned.replaceAllMapped(

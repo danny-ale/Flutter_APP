@@ -40,7 +40,6 @@ class _WalletPageState extends State<WalletPage> {
         child: ListView(
           padding: const EdgeInsets.all(20),
           children: [
-            // Balance Card
             Container(
               padding: const EdgeInsets.all(24),
               decoration: BoxDecoration(
@@ -91,7 +90,6 @@ class _WalletPageState extends State<WalletPage> {
               ),
             ),
             const SizedBox(height: 32),
-            // Saved Cards
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
@@ -115,7 +113,6 @@ class _WalletPageState extends State<WalletPage> {
               onSetDefault: () => _setDefaultCard(card.id),
             )),
             const SizedBox(height: 32),
-            // Transaction History
             const Text(
               'Historial de Transacciones',
               style: TextStyle(
