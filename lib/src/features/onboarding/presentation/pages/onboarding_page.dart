@@ -24,8 +24,8 @@ class _OnboardingPageState extends State<OnboardingPage> {
     ),
     OnboardingScreen(
       title: 'Bienvenido a',
-      subtitle: 'Taxip',
-      description: 'El mejor proveedor de servicios logísticos',
+      subtitle: 'MoveNow',
+      description: 'La mejor forma de moverte por la ciudad. Rastrea tus viajes en tiempo real, recibe actualizaciones instantáneas y disfruta de una experiencia de viaje sin complicaciones.',
       imageUrl: 'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1000&auto=format&fit=crop',
       backgroundColor: const Color(0xFF8B4513),
       hasImage: true,
@@ -33,14 +33,14 @@ class _OnboardingPageState extends State<OnboardingPage> {
     OnboardingScreen(
       title: 'Métodos de pago fáciles',
       subtitle: '',
-      description: 'Tenemos varios métodos de pago disponibles para ti: Billetera virtual, Tarjetas de Crédito-Débito, y USSD.',
+      description: 'Tenemos varios métodos de pago disponibles para ti: Billetera virtual, Tarjetas de Crédito-Débito, entre otros.',
       icon: Icons.credit_card,
       backgroundColor: const Color(0xFF2563EB),
       hasImage: false,
     ),
     OnboardingScreen(
       title: 'Mejoremos tu día',
-      subtitle: 'con Taxip',
+      subtitle: 'con MoveNow',
       description: 'Crea una cuenta para empezar a rastrear tus viajes y recibir actualizaciones. Es fácil registrarse:',
       icon: Icons.person,
       backgroundColor: const Color(0xFF2563EB),

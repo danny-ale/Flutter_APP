@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../../../../app/router/app_router.dart';
+import '../../../../core/services/trip_service.dart';
+import '../../../../shared/models/trip_model.dart';
+
 class BookingPage extends StatefulWidget {
   const BookingPage({super.key});
 
@@ -598,6 +602,54 @@ class BookingCompleteScreen extends StatelessWidget {
                       ],
                     ),
                   ],
+                ),
+              ),
+              const SizedBox(height: 20),
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: const Color(0xFF2563EB),
+                    padding: const EdgeInsets.symmetric(vertical: 14),
+                  ),
+                  onPressed: () {
+                    // Crear el viaje con datos de ejemplo
+                    final trip = Trip(
+                      id: 'TRIP_${DateTime.now().millisecondsSinceEpoch}',
+                      origin: 'Calle Principal 123, Monterrey',
+                      destination: 'Paseo Santa Lucia, Monterrey',
+                      carType: 'Comfort',
+                      driverName: 'Carlos',
+                      driverRating: '4.9',
+                      carPlate: 'MTY-123',
+                      paymentMethod: 'Tarjeta de crédito',
+                      estimatedCost: 250.00,
+                      status: 'confirmed',
+                      estimatedMinutes: 5,
+                      driverLatitude: 25.6867,
+                      driverLongitude: -100.3161,
+                      driverImage: 'assets/driver.png',
+                    );
+
+                    // Guardar el viaje en el servicio
+                    final tripService = TripService();
+                    tripService.setCurrentTrip(trip);
+
+                    // Navegar a la pantalla de viaje en progreso
+                    Navigator.pushNamedAndRemoveUntil(
+                      context,
+                      AppRouter.tripInProgress,
+                      (route) => route.settings.name == AppRouter.dashboard,
+                    );
+                  },
+                  child: const Text(
+                    'Seguir viaje',
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.white,
+                    ),
+                  ),
                 ),
               ),
             ],

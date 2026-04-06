@@ -181,7 +181,7 @@ class LoginInitialScreen extends StatelessWidget {
               Center(
                 child: RichText(
                   text: TextSpan(
-                    text: '¿Nuevo en Taxip? ',
+                    text: '¿Nuevo en MoveNow? ',
                     style: const TextStyle(color: Colors.black54),
                     children: [
                       WidgetSpan(
@@ -376,7 +376,7 @@ class _SignInScreenState extends State<SignInScreen> {
               Center(
                 child: RichText(
                   text: TextSpan(
-                    text: '¿Nuevo en Taxip? ',
+                    text: '¿Nuevo en MoveNow? ',
                     style: const TextStyle(color: Colors.black54, fontSize: 14),
                     children: [
                       WidgetSpan(
