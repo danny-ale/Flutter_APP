@@ -423,7 +423,7 @@ class _SelectPaymentScreenState extends State<SelectPaymentScreen> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                '${widget.ticketCount} ${widget.ticketCount == 1 ? 'Ticket' : 'Tickets'} × ₹50 = ₹$_totalPrice',
+                '${widget.ticketCount} ${widget.ticketCount == 1 ? 'Boleto' : 'Boletos'} × \$50 MXN = \$${_totalPrice} MXN',
                 style: const TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
@@ -439,8 +439,8 @@ class _SelectPaymentScreenState extends State<SelectPaymentScreen> {
               ),
               const SizedBox(height: 16),
               _PaymentOption(
-                title: 'My Wallet',
-                subtitle: '₹ 5000.00',
+                title: 'Mi Cartera',
+                subtitle: '\$5,000.00 MXN',
                 icon: Icons.account_balance_wallet,
                 value: 'wallet',
                 isSelected: _selectedPayment == 'wallet',
@@ -453,8 +453,8 @@ class _SelectPaymentScreenState extends State<SelectPaymentScreen> {
               ),
               const SizedBox(height: 12),
               _PaymentOption(
-                title: 'Add Balance',
-                subtitle: 'Top up your wallet',
+                title: 'Añadir Saldo',
+                subtitle: 'Recarga tu cartera',
                 icon: Icons.add_circle_outline,
                 value: 'topup',
                 isSelected: _selectedPayment == 'topup',
@@ -467,7 +467,7 @@ class _SelectPaymentScreenState extends State<SelectPaymentScreen> {
               ),
               const SizedBox(height: 12),
               _PaymentOption(
-                title: 'Debit Card',
+                title: 'Tarjeta de Débito',
                 subtitle: 'Visa/Mastercard',
                 icon: Icons.credit_card,
                 value: 'card',
@@ -980,7 +980,7 @@ class QrCodeScreen extends StatelessWidget {
                           children: [
                             const Text('Precio Total'),
                             Text(
-                              '₹$totalPrice',
+                              '\$${totalPrice} MXN',
                               style: const TextStyle(fontWeight: FontWeight.bold),
                             ),
                           ],
@@ -1013,7 +1013,7 @@ class QrCodeScreen extends StatelessWidget {
                     ),
                   ),
                   child: const Text(
-                    'Done',
+                    'Listo',
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: 16,
@@ -1117,7 +1117,7 @@ class TicketConfirmationScreen extends StatelessWidget {
                           children: [
                             const Text('Monto Total'),
                             Text(
-                              '₹$totalPrice',
+                              '\$${totalPrice} MXN',
                               style: const TextStyle(
                                 fontWeight: FontWeight.bold,
                                 fontSize: 16,
@@ -1153,7 +1153,7 @@ class TicketConfirmationScreen extends StatelessWidget {
                     ),
                   ),
                   child: const Text(
-                    'Back to Home',
+                    'Volver al Inicio',
                     style: TextStyle(
                       color: Colors.white,
                       fontSize: 16,

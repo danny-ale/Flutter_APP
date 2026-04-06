@@ -320,7 +320,7 @@ class _SelectCarScreenState extends State<SelectCarScreen> {
               _CarOption(
                 title: 'Estándar',
                 subtitle: '2 Pasajeros',
-                price: r'$300.0',
+                price: r'$300.0 MXN',
                 isSelected: _selectedCar == 'standard',
                 onTap: () {
                   setState(() {
@@ -332,7 +332,7 @@ class _SelectCarScreenState extends State<SelectCarScreen> {
               _CarOption(
                 title: 'Premium',
                 subtitle: '4 Pasajeros',
-                price: r'$400',
+                price: r'$400 MXN',
                 isSelected: _selectedCar == 'premium',
                 onTap: () {
                   setState(() {
@@ -344,7 +344,7 @@ class _SelectCarScreenState extends State<SelectCarScreen> {
               _CarOption(
                 title: 'Grupo',
                 subtitle: '6 Pasajeros',
-                price: r'$700',
+                price: r'$700 MXN',
                 isSelected: _selectedCar == 'group',
                 onTap: () {
                   setState(() {
@@ -441,7 +441,7 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
               // Payment options
               _PaymentOption(
                 title: 'Mi Cartera',
-                subtitle: r'$ 5000.00',
+                subtitle: r'$5,000.00 MXN',
                 icon: Icons.account_balance_wallet,
                 isSelected: _selectedPayment == 'wallet',
                 onTap: () {
@@ -593,7 +593,7 @@ class BookingCompleteScreen extends StatelessWidget {
                       children: [
                         const Text('Tarifa estimada'),
                         Text(
-                          r'$250.00',
+                          r'$250.00 MXN',
                           style: TextStyle(
                             fontWeight: FontWeight.bold,
                             color: Colors.grey[800],
@@ -831,7 +831,7 @@ class _InstallmentSelectionScreenState
               const SizedBox(height: 20),
               _InstallmentOption(
                 title: 'Pago completo',
-                subtitle: r'$500 - Hoy',
+                subtitle: r'$500 MXN - Hoy',
                 value: 'full',
                 isSelected: _selectedInstallment == 'full',
                 onTap: () {
@@ -843,7 +843,7 @@ class _InstallmentSelectionScreenState
               const SizedBox(height: 12),
               _InstallmentOption(
                 title: '3 cuotas',
-                subtitle: r'$166.67 x 3',
+                subtitle: r'$166.67 x 3 MXN',
                 value: '3',
                 isSelected: _selectedInstallment == '3',
                 onTap: () {
@@ -855,7 +855,7 @@ class _InstallmentSelectionScreenState
               const SizedBox(height: 12),
               _InstallmentOption(
                 title: '6 cuotas',
-                subtitle: r'$83.34 x 6',
+                subtitle: r'$83.34 x 6 MXN',
                 value: '6',
                 isSelected: _selectedInstallment == '6',
                 onTap: () {
@@ -867,7 +867,7 @@ class _InstallmentSelectionScreenState
               const SizedBox(height: 12),
               _InstallmentOption(
                 title: '12 cuotas',
-                subtitle: r'$41.67 x 12',
+                subtitle: r'$41.67 x 12 MXN',
                 value: '12',
                 isSelected: _selectedInstallment == '12',
                 onTap: () {

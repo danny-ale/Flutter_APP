@@ -584,7 +584,7 @@ class _TripInProgressPageState extends State<TripInProgressPage> {
                             ),
                             const SizedBox(height: 4),
                             Text(
-                              '\$${_trip.estimatedCost.toStringAsFixed(2)}',
+                              '\$${_trip.estimatedCost.toStringAsFixed(2)} MXN',
                               style: const TextStyle(
                                 fontSize: 16,
                                 fontWeight: FontWeight.bold,
